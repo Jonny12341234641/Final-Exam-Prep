@@ -1,0 +1,120 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{geometry}
+\geometry{margin=1in}
+
+\begin{document}
+
+\section*{Question 1}
+
+\textbf{a)} Briefly explain the meaning of each of the following terms, in relation to numerical algorithms and numerical computation:
+\begin{itemize}
+    \item (i) Absolute errог
+    \item (ii) Relative error
+    \item (iii) Percentage error
+    \item {[15 marks]}
+\end{itemize}
+
+\textbf{b)} 
+\begin{itemize}
+    \item \textbf{(i)} $x_{a}$ and $y_{a}$ be approximate values of two numbers whose true values $x_{t}$ and $y_{t}$ and the corresponding absolute errors are $e_{x}$ and $e_{y}$ respectively. Show that absolute error and relative error of product of two numbers can be approximated to $|x_{a}|e_{y}+|y_{a}|e_{x}$ and $\frac{e_{x}}{x_{a}}+\frac{e_{y}}{y_{a}}$ respectively. [25 marks]
+    \item \textbf{(ii)} A rectangular board is measured with a scale having accuracy of 0.2cm. The length and width are measured as 45.2cm and 22.4cm respectively. Using the above result calculate the relative error and percentage error in the area of the board [20 marks]
+\end{itemize}
+
+\textbf{c)} 
+\begin{itemize}
+    \item \textbf{(i)} Write down the format of 32-bit IEEE floating point number. [10 marks]
+    \item \textbf{(ii)} Show that $C14_{16}+414_{16}=0$ using IEEE single precision floating point number format. [30 marks]
+\end{itemize}
+
+\vspace{0.5cm}
+\hrule
+\vspace{0.5cm}
+
+\section*{Question 2}
+
+Suppose that the function $g(x)=e^{-x}-x$ has a zero in the interval [0, 1].
+
+\textbf{a)} 
+\begin{itemize}
+    \item \textbf{(i)} Find the root of the given function after 3 iterations of Bisection method.
+    \item \textbf{(ii)} Hence, justify that the order of convergence and the rate of convergence of Bisection method are 1 and $\frac{1}{2}$ respectively. 40 Marks
+\end{itemize}
+
+\textbf{b)} 
+\begin{itemize}
+    \item \textbf{(i)} Explain the main difference between Secant method and Regular Falsi method.
+    \item \textbf{(ii)} Calculate 3 iterations of each of following methods for the given function.
+    \begin{enumerate}
+        \item Secant method.
+        \item Regular Falsi method.
+    \end{enumerate}
+    Which method is more powerful for the given function? Justify your answer. [60 marks]
+\end{itemize}
+
+\vspace{0.5cm}
+\hrule
+\vspace{0.5cm}
+
+\section*{Question 3}
+
+\textbf{a)} 
+\begin{itemize}
+    \item \textbf{(i)} In the usual notation, obtain the equations of the linear least square polynomial $y(x)=a+bx$ as:
+    \begin{equation*}
+    \sum_{i=1}^{n}y_{i}=an+b\sum_{i=1}^{n}x_{i}
+    \end{equation*}
+    \begin{equation*}
+    \sum_{i=1}^{n}x_{i}y_{i}=a\sum_{i=1}^{n}x_{i}+b\sum_{i=1}^{n}x_{i}^{2}
+    \end{equation*}
+    where n is the number of data points. [20 marks]
+    \item \textbf{(ii)} A store manager wants to know the demand of an item y in future. The daily sales of y for four consecutive days are listed in the following table.
+    \begin{itemize}
+        \item Days: 1234
+        \item Sales of y: 0 37 10
+    \end{itemize}
+    Using above equations in part (i). obtain the polynomial which fits the above data. Estimate the demand of the item in day 5 and 6 [20 marks]
+\end{itemize}
+
+\textbf{b)} In the usual notaton, a natural cubic spline formula in $(x_{i}\le x\le x_{i+1})$ is given by, \\
+$f_{i}(x)=\frac{1}{6}(x_{i+1}-x)^{3}M_{t}+\frac{1}{6}(x-x_{i})^{3}M_{i+1}+(x_{i+1}-x)(y_{i}-\frac{1}{6}M_{i})+(x-x_{i})(y_{i+1}-\frac{1}{6}M_{i+1})$ \\
+having \\
+$M_{i}+4M_{i+1}+M_{i+2}=6(y_{i}-2y_{i+1}+y_{i+2})$, for $i=0,1,2,3,....$ .
+\begin{itemize}
+    \item \textbf{(i)} Write down the boundary conditions for natural cubic spline of $n+1$ points $x_{0},x_{1},x_{2},\cdot\cdot\cdot,x_{n}$ whose function values are $y(x_{0}),y(x_{1}),y(x_{2}),\cdot\cdot\cdot,y(x_{n})$ respectively.
+    \item \textbf{(ii)} Suppose that values of r and y are given by
+    \begin{itemize}
+        \item x: 1, 23
+        \item y: -, 5-43
+    \end{itemize}
+    Find the natural cubic splines and evaluate $y(1.5)$ and $y^{\prime}(2.5)$. [40 marks]
+\end{itemize}
+
+\textbf{c)} Using Newton's divided difference formula, find the missing value of the table. [ 20 marks]
+\begin{itemize}
+    \item X: 12456
+    \item $f(x)$: 14, 15 5, 9
+\end{itemize}
+
+\vspace{0.5cm}
+\hrule
+\vspace{0.5cm}
+
+\section*{Question 4}
+
+\textbf{a)} Write down the form of Lagrange interpolation polynomial for equally spaced data points $(x_{0},f_{0})$, $(x_{1},f_{1})$, $(x_{2},f_{2})$ and $(x_{3},f_{3})$ \\
+Hence, obtain the expression for $\int_{x_{0}}^{x_{3}}f(x)dx.$ [15 marks]
+
+\textbf{b)} Suppose that composite Simpson's $3/8$ rule is
+\begin{equation*}
+\int_{x_{0}}^{x_{n}}f(x)dx\approx\frac{3h}{8}[f(x_{0})+3\sum_{i=1}^{\frac{\pi}{3}}[f(x_{3i-2})+f(x_{3i-1})]+2\sum_{i=1}^{\frac{n}{3-1}}f(x_{3t})+f(x_{n})].
+\end{equation*}
+Evaluate
+\begin{equation*}
+\int_{0}^{1}\frac{x}{1+x^{2}}dx
+\end{equation*}
+by using Simpson's $3/8$ rule, dividing the interval into 3 equal parts. [35 marks] \\
+Hence, find an approximate value for $log\sqrt{2}$ [15 marks]
+
+\end{document}
